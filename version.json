@@ -1,1 +1,1 @@
-{"version": "2.2.6", "apk": "apk/DietDesk-2.2.6.apk", "sha256": "d2007210267a211fe6692bb0c8d90b95c4475b13ccf7afa61c5cf4af938210c8", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Più utilizzati solo con gli alimenti usati, scorrimento dell'elenco Alimenti corretto"}
+{"version": "2.2.7", "apk": "apk/DietDesk-2.2.7.apk", "sha256": "616d0a354cd6cf0c06239d7cadd67a8b5f76a32ba2bfa88561300e330445ea59", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Corretto il pulsante + che si duplicava dopo un cambio di ordinamento"}
