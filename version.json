@@ -1,1 +1,1 @@
-{"version": "2.2.5", "apk": "apk/DietDesk-2.2.5.apk", "sha256": "f77ec9166dd597f9b780c004262058e11ece8c56e2247b994bad09936f4d4ce2", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Elenco Alimenti completo e ordinamento Più utilizzati"}
+{"version": "2.2.6", "apk": "apk/DietDesk-2.2.6.apk", "sha256": "d2007210267a211fe6692bb0c8d90b95c4475b13ccf7afa61c5cf4af938210c8", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Più utilizzati solo con gli alimenti usati, scorrimento dell'elenco Alimenti corretto"}
