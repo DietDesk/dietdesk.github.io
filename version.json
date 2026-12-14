@@ -1,1 +1,1 @@
-{"version": "2.2.7", "apk": "apk/DietDesk-2.2.7.apk", "sha256": "616d0a354cd6cf0c06239d7cadd67a8b5f76a32ba2bfa88561300e330445ea59", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Corretto il pulsante + che si duplicava dopo un cambio di ordinamento"}
+{"version": "2.2.8", "apk": "apk/DietDesk-2.2.8.apk", "sha256": "f3bcd85169387fae046d153bac8e57091ad7e5dea694fbe08132c785bacd7f69", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Alone del pulsante + più piccolo e centrato"}
