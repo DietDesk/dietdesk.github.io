@@ -1,1 +1,1 @@
-{"version": "2.2.9", "apk": "apk/DietDesk-2.2.9.apk", "sha256": "7f5b3df22c519ce6cfd476fd6ba2f53fd87679fd739dc9638ca6337e151ce92f", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Schede, giorno e riquadro dei nutrienti restano in alto scorrendo"}
+{"version": "2.2.10", "apk": "apk/DietDesk-2.2.10.apk", "sha256": "2dd57c976c4141fbadfd36067733890ddc8ecc864504be8841d84a6204fc2230", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Giorno/Settimana nella riga del giorno, riquadro dei nutrienti compatto e graduale"}
