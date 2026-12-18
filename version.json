@@ -1,1 +1,1 @@
-{"version": "2.2.10", "apk": "apk/DietDesk-2.2.10.apk", "sha256": "2dd57c976c4141fbadfd36067733890ddc8ecc864504be8841d84a6204fc2230", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Giorno/Settimana nella riga del giorno, riquadro dei nutrienti compatto e graduale"}
+{"version": "2.2.11", "apk": "apk/DietDesk-2.2.11.apk", "sha256": "87fa4034897e9779ee3d617e4a385e49a7738fff1ff0947a68380b22a1070aec", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Sul telefono resta in alto solo il riquadro dei nutrienti, che si comprime seguendo lo scorrimento"}
