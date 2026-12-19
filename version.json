@@ -1,1 +1,1 @@
-{"version": "2.2.11", "apk": "apk/DietDesk-2.2.11.apk", "sha256": "87fa4034897e9779ee3d617e4a385e49a7738fff1ff0947a68380b22a1070aec", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Sul telefono resta in alto solo il riquadro dei nutrienti, che si comprime seguendo lo scorrimento"}
+{"version": "2.2.12", "apk": "apk/DietDesk-2.2.12.apk", "sha256": "4f5b28c0c8443e5aa8c560e77fb04d886b1394850623967fab2812fda66ad965", "reinstall": true, "reinstallBelow": "2.0.0", "note": "Ricerca avanzata nelle diete, anche dalla dieta con importazione degli alimenti"}
